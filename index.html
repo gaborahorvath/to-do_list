@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JS To-Do Alkalmazás</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Feladatkezelő</h1>
+            <p>Egyetemi Projekt - 3. Mérföldkő</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <input type="text" id="taskInput" placeholder="Mit szeretnél elvégezni?">
+                <button id="addButton">Hozzáadás</button>
+            </div>
+            
+            <div class="error-message" id="errorMessage">Kérlek, írj be egy feladatot!</div>
+            
+            <ul id="taskList" class="task-list">
+                <!-- A JavaScript ide generálja a listaelemeket -->
+            </ul>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
